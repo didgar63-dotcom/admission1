@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "name": "دانشگاه تهران",
+    "country": "ایران",
+    "city": "تهران",
+    "level": "کارشناسی ارشد",
+    "fields": [
+      "مهندسی کامپیوتر",
+      "علوم داده",
+      "مهندسی برق"
+    ],
+    "deadline": "2026-02-28",
+    "tuition": 0,
+    "scholarship_available": false,
+    "description": "دانشگاه دولتی معتبر در پایتخت ایران با برنامه‌های متنوع پژوهشی.",
+    "apply_link": "https://ut.ac.ir"
+  },
+  {
+    "id": 2,
+    "name": "University of Toronto",
+    "persian_name": "دانشگاه تورنتو",
+    "country": "کانادا",
+    "city": "Toronto",
+    "level": "PhD",
+    "fields": [
+      "Computer Science",
+      "Data Science",
+      "Electrical Engineering"
+    ],
+    "deadline": "2026-01-15",
+    "tuition": 45000,
+    "scholarship_available": true,
+    "description": "برنامه‌های تحقیقاتی قوی و فرصت‌های RA/TA زیاد.",
+    "apply_link": "https://future.utoronto.ca"
+  },
+  {
+    "id": 3,
+    "name": "Technical University of Munich",
+    "persian_name": "دانشگاه صنعتی مونیخ",
+    "country": "آلمان",
+    "city": "Munich",
+    "level": "PhD",
+    "fields": [
+      "Computer Science",
+      "Mechanical Engineering"
+    ],
+    "deadline": "2025-12-20",
+    "tuition": 0,
+    "scholarship_available": true,
+    "description": "دانشگاه فنی برتر آلمان با برنامه‌های پژوهشی گسترده.",
+    "apply_link": "https://www.tum.de"
+  },
+  {
+    "id": 4,
+    "name": "University of Oxford",
+    "persian_name": "دانشگاه آکسفورد",
+    "country": "انگلستان",
+    "city": "Oxford",
+    "level": "MSc",
+    "fields": [
+      "Data Science",
+      "Artificial Intelligence"
+    ],
+    "deadline": "2025-11-15",
+    "tuition": 38000,
+    "scholarship_available": true,
+    "description": "یکی از قدیمی‌ترین و معتبرترین دانشگاه‌های جهان.",
+    "apply_link": "https://www.ox.ac.uk"
+  },
+  {
+    "id": 5,
+    "name": "LMU Munich",
+    "persian_name": "دانشگاه لودویگ ماکسیمیلیان",
+    "country": "آلمان",
+    "city": "Munich",
+    "level": "MSc",
+    "fields": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "deadline": "2026-03-01",
+    "tuition": 0,
+    "scholarship_available": false,
+    "description": "دانشگاهی معتبر در آلمان با شرایط بدون شهریه برای برخی برنامه‌ها.",
+    "apply_link": "https://www.en.uni-muenchen.de"
+  },
+  {
+    "id": 6,
+    "name": "McGill University",
+    "persian_name": "دانشگاه مک‌گیل",
+    "country": "کانادا",
+    "city": "Montreal",
+    "level": "MSc",
+    "fields": [
+      "Computer Science",
+      "Electrical Engineering"
+    ],
+    "deadline": "2026-02-01",
+    "tuition": 32000,
+    "scholarship_available": true,
+    "description": "دانشگاهی بین‌المللی در کانادا با فرصت‌های فاند.",
+    "apply_link": "https://www.mcgill.ca"
+  },
+  {
+    "id": 7,
+    "name": "ETH Zurich",
+    "persian_name": "ETH زوریخ",
+    "country": "سوئیس",
+    "city": "Zurich",
+    "level": "PhD",
+    "fields": [
+      "Computer Science",
+      "Robotics"
+    ],
+    "deadline": "2026-01-31",
+    "tuition": 0,
+    "scholarship_available": true,
+    "description": "دانشگاه فنی مشهور با تمرکز بر پژوهش‌های پیشرفته.",
+    "apply_link": "https://ethz.ch"
+  },
+  {
+    "id": 8,
+    "name": "University of British Columbia",
+    "persian_name": "دانشگاه بریتیش کلمبیا",
+    "country": "کانادا",
+    "city": "Vancouver",
+    "level": "MSc",
+    "fields": [
+      "Data Science",
+      "Computer Science"
+    ],
+    "deadline": "2026-03-15",
+    "tuition": 31000,
+    "scholarship_available": true,
+    "description": "دارای برنامه‌های متنوع و فرصت‌های تحقیقاتی.",
+    "apply_link": "https://www.ubc.ca"
+  },
+  {
+    "id": 9,
+    "name": "University of Amsterdam",
+    "persian_name": "دانشگاه آمستردام",
+    "country": "هلند",
+    "city": "Amsterdam",
+    "level": "MSc",
+    "fields": [
+      "Data Science",
+      "AI"
+    ],
+    "deadline": "2025-12-01",
+    "tuition": 20000,
+    "scholarship_available": false,
+    "description": "مناسب برای برنامه‌های بین‌المللی در علوم داده.",
+    "apply_link": "https://www.uva.nl"
+  },
+  {
+    "id": 10,
+    "name": "University of Melbourne",
+    "persian_name": "دانشگاه ملبورن",
+    "country": "استرالیا",
+    "city": "Melbourne",
+    "level": "PhD",
+    "fields": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "deadline": "2026-02-20",
+    "tuition": 35000,
+    "scholarship_available": true,
+    "description": "دانشگاه پیشرو در استرالیا با فرصت‌های فاند.",
+    "apply_link": "https://www.unimelb.edu.au"
+  }
+]
